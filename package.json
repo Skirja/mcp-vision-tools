@@ -1,0 +1,39 @@
+{
+  "name": "mcp-vision-tools",
+  "version": "1.0.0",
+  "description": "MCP server providing vision tools for image analysis",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "mcp-vision-tools": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "dev": "tsc --watch",
+    "start": "node build/index.js",
+    "clean": "rm -rf build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "build",
+    "prompts"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "vision",
+    "image-analysis",
+    "ocr",
+    "ui-to-code"
+  ],
+  "license": "MIT"
+}
